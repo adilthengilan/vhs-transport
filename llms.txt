@@ -1,6 +1,8 @@
-> VHS Transport provides transportation and vehicle rental services in the UAE.
+# VHS Transport
 
-## Main Services
+> VHS Transport provides transportation and vehicle rental services in the United Arab Emirates, including airport transfers, car and bus rental, city tours, staff, school, college, labour and oilfield transportation.
+
+## Services
 
 - Airport Transfer
 - Bus Rental
@@ -11,7 +13,7 @@
 - Labour Transportation
 - Oilfield Transportation Services
 
-## Service Locations
+## Service Areas
 
 - United Arab Emirates
 - Abu Dhabi
@@ -19,8 +21,8 @@
 
 ## Website
 
-- Homepage: https://vhstransport.com/
+- [Homepage](https://vhstransport.com/): Main website with detailed service, coverage and contact information
 
-## Additional Information
+## Optional
 
-Refer to the website's published pages for detailed service information, location coverage, and contact details.
+- Refer to the website's published pages for detailed service information, location coverage and contact details.
